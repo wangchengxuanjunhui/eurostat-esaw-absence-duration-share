@@ -1,0 +1,875 @@
+{
+  "generated": "2026-12-23",
+  "round": "round-007 candidate 1",
+  "dataset": "Eurostat hsw_mi02 (NR, nace_r2=A_C-N); hsw_mi01 RT_SINC D_GE4 TOTAL",
+  "seed": 20261223,
+  "B": 2000,
+  "assertions": {
+    "valid_485": true,
+    "main_297": true,
+    "c90_317": true,
+    "pairs_316": true,
+    "annual_17_negative": true,
+    "annual_ex20_16_negative": true,
+    "spearman_2024_-0.4105": true,
+    "geo_all_18_-0.4246": true,
+    "common_15_0.0423": true,
+    "sex_pairs_305": true,
+    "panelC_sum_0.9504": true,
+    "table_s1_516": true,
+    "table_s1_status_counts": {
+      "main_sample": 297,
+      "excluded_coverage_lt_0.90": 159,
+      "excluded_2020": 20,
+      "excluded_2020_and_coverage_lt_0.90": 9,
+      "excluded_all_bands_zero": 31
+    },
+    "all_pass": true
+  },
+  "sample_definition": {
+    "valid_country_years": 485,
+    "cov90_incl2020": 317,
+    "cov90_with_rt_sinc": 316,
+    "missing_rate_in_cov90": [
+      [
+        "PT",
+        2008
+      ]
+    ],
+    "pairs_2020": 20,
+    "pairs_ex2020": 296,
+    "rule": "country-year with seven-band sum > 0, D_GE4 present, coverage ratio >= 0.90, and non-missing hsw_mi01 RT_SINC D_GE4 value; 2020 included in the primary paired set",
+    "annual_all_17": {
+      "2008": {
+        "n": 16,
+        "spearman": -0.2971
+      },
+      "2009": {
+        "n": 16,
+        "spearman": -0.1412
+      },
+      "2010": {
+        "n": 18,
+        "spearman": -0.0485
+      },
+      "2011": {
+        "n": 18,
+        "spearman": -0.1125
+      },
+      "2012": {
+        "n": 18,
+        "spearman": -0.1084
+      },
+      "2013": {
+        "n": 18,
+        "spearman": -0.2487
+      },
+      "2014": {
+        "n": 19,
+        "spearman": -0.093
+      },
+      "2015": {
+        "n": 19,
+        "spearman": -0.3807
+      },
+      "2016": {
+        "n": 18,
+        "spearman": -0.2652
+      },
+      "2017": {
+        "n": 19,
+        "spearman": -0.1895
+      },
+      "2018": {
+        "n": 20,
+        "spearman": -0.2992
+      },
+      "2019": {
+        "n": 19,
+        "spearman": -0.0158
+      },
+      "2020": {
+        "n": 20,
+        "spearman": -0.4677
+      },
+      "2021": {
+        "n": 19,
+        "spearman": -0.4509
+      },
+      "2022": {
+        "n": 20,
+        "spearman": -0.4301
+      },
+      "2023": {
+        "n": 20,
+        "spearman": -0.3835
+      },
+      "2024": {
+        "n": 19,
+        "spearman": -0.4105
+      }
+    },
+    "annual_ex2020_16_range": [
+      -0.4509,
+      -0.0158
+    ],
+    "per_country_ge8y_all": {
+      "n": 18,
+      "median": -0.4246,
+      "q1": -0.6559,
+      "q3": 0.0182,
+      "positive": [
+        "CH",
+        "DK",
+        "EE",
+        "IE",
+        "MT",
+        "PL"
+      ]
+    },
+    "per_country_ge8y_ex2020": {
+      "n": 16,
+      "median": -0.3784,
+      "positive": [
+        "CH",
+        "DK",
+        "EE",
+        "IE",
+        "MT",
+        "PL"
+      ],
+      "values": {
+        "AT": -0.6679,
+        "BE": -0.8941,
+        "BG": -0.0441,
+        "CH": 0.4206,
+        "DK": 0.0182,
+        "EE": 0.3235,
+        "ES": -0.7471,
+        "FI": -0.8471,
+        "FR": -0.4353,
+        "IE": 0.1794,
+        "IT": -0.9396,
+        "LU": -0.5235,
+        "MT": 0.6882,
+        "NL": -0.5,
+        "PL": 0.8206,
+        "PT": -0.3214
+      }
+    },
+    "per_country_ge8y_ex_b": {
+      "n": 16,
+      "median": -0.342
+    }
+  },
+  "bootstrap": {
+    "pooled_main_median": {
+      "point": 0.4151,
+      "n": 297,
+      "ci_low": 0.4084,
+      "ci_high": 0.4305,
+      "method": "percentile bootstrap resampling country-years",
+      "B": 2000,
+      "seed": 20261223
+    },
+    "y2024_median": {
+      "point": 0.4603,
+      "n": 19,
+      "ci_low": 0.3642,
+      "ci_high": 0.5034,
+      "method": "percentile bootstrap resampling country-years",
+      "B": 2000,
+      "seed": 20261223
+    },
+    "y2008_median": {
+      "point": 0.3975,
+      "n": 17,
+      "ci_low": 0.3405,
+      "ci_high": 0.4684,
+      "method": "percentile bootstrap resampling country-years",
+      "B": 2000,
+      "seed": 20261223
+    },
+    "y2020_median_cov90": {
+      "point": 0.4615,
+      "n": 20,
+      "ci_low": 0.3965,
+      "ci_high": 0.5154,
+      "method": "percentile bootstrap resampling country-years",
+      "B": 2000,
+      "seed": 20261223
+    },
+    "paired_2008_2024_delta": {
+      "point": 0.0423,
+      "n": 15,
+      "ci_low": -0.0348,
+      "ci_high": 0.0799,
+      "n_positive": 10,
+      "prop_positive": 0.6667,
+      "prop_positive_ci_low": 0.4667,
+      "prop_positive_ci_high": 0.8667,
+      "method": "paired bootstrap resampling countries",
+      "B": 2000,
+      "seed": 20261223
+    }
+  },
+  "country_level": {
+    "n_countries": 26,
+    "years_per_country_min_median_max": [
+      2,
+      15.5,
+      16
+    ],
+    "top_contributors": [
+      [
+        "BE",
+        16
+      ],
+      [
+        "BG",
+        16
+      ],
+      [
+        "CH",
+        16
+      ],
+      [
+        "EE",
+        16
+      ],
+      [
+        "ES",
+        16
+      ]
+    ],
+    "pooled_country_year_median": 0.4151,
+    "median_of_country_means": 0.4318,
+    "median_of_country_means_q1q3": [
+      0.3319,
+      0.5274
+    ],
+    "median_of_country_medians": 0.4262,
+    "median_of_country_medians_q1q3": [
+      0.3322,
+      0.5195
+    ],
+    "mean_of_country_means": 0.4575,
+    "country_mean_min_max": [
+      0.103,
+      0.9998
+    ],
+    "country_mean_min_geo": "LV",
+    "country_mean_max_geo": "CZ",
+    "cluster_bootstrap_pooled_median": {
+      "point": 0.4151,
+      "n_country_years": 297,
+      "n_clusters": 26,
+      "ci_low": 0.3418,
+      "ci_high": 0.4652,
+      "method": "percentile cluster bootstrap resampling countries with all their country-years",
+      "B": 2000,
+      "seed": 20261223
+    },
+    "per_country": {
+      "AT": {
+        "n_years": 15,
+        "mean": 0.3057,
+        "median": 0.3043
+      },
+      "BE": {
+        "n_years": 16,
+        "mean": 0.4194,
+        "median": 0.4155
+      },
+      "BG": {
+        "n_years": 16,
+        "mean": 0.783,
+        "median": 0.7898
+      },
+      "CH": {
+        "n_years": 16,
+        "mean": 0.3914,
+        "median": 0.3924
+      },
+      "CZ": {
+        "n_years": 3,
+        "mean": 0.9998,
+        "median": 0.9999
+      },
+      "DE": {
+        "n_years": 7,
+        "mean": 0.2625,
+        "median": 0.2636
+      },
+      "DK": {
+        "n_years": 11,
+        "mean": 0.3362,
+        "median": 0.3351
+      },
+      "EE": {
+        "n_years": 16,
+        "mean": 0.5629,
+        "median": 0.5655
+      },
+      "EL": {
+        "n_years": 4,
+        "mean": 0.6056,
+        "median": 0.6068
+      },
+      "ES": {
+        "n_years": 16,
+        "mean": 0.4153,
+        "median": 0.4126
+      },
+      "FI": {
+        "n_years": 16,
+        "mean": 0.2941,
+        "median": 0.3004
+      },
+      "FR": {
+        "n_years": 16,
+        "mean": 0.4555,
+        "median": 0.4589
+      },
+      "HR": {
+        "n_years": 6,
+        "mean": 0.5274,
+        "median": 0.5195
+      },
+      "HU": {
+        "n_years": 7,
+        "mean": 0.3959,
+        "median": 0.3787
+      },
+      "IE": {
+        "n_years": 16,
+        "mean": 0.2853,
+        "median": 0.2894
+      },
+      "IT": {
+        "n_years": 13,
+        "mean": 0.4596,
+        "median": 0.4671
+      },
+      "LT": {
+        "n_years": 3,
+        "mean": 0.644,
+        "median": 0.6471
+      },
+      "LU": {
+        "n_years": 16,
+        "mean": 0.3911,
+        "median": 0.4113
+      },
+      "LV": {
+        "n_years": 7,
+        "mean": 0.103,
+        "median": 0.0118
+      },
+      "MT": {
+        "n_years": 16,
+        "mean": 0.2861,
+        "median": 0.2922
+      },
+      "NL": {
+        "n_years": 16,
+        "mean": 0.4442,
+        "median": 0.437
+      },
+      "PL": {
+        "n_years": 16,
+        "mean": 0.6017,
+        "median": 0.5983
+      },
+      "PT": {
+        "n_years": 16,
+        "mean": 0.4614,
+        "median": 0.464
+      },
+      "RO": {
+        "n_years": 5,
+        "mean": 0.6525,
+        "median": 0.6435
+      },
+      "SI": {
+        "n_years": 2,
+        "mean": 0.4798,
+        "median": 0.4798
+      },
+      "UK": {
+        "n_years": 6,
+        "mean": 0.3319,
+        "median": 0.3322
+      }
+    }
+  },
+  "standardisation": {
+    "age_weights_from_pooled_D_GE4": {
+      "Y18-24": 0.1316,
+      "Y25-34": 0.2374,
+      "Y35-44": 0.2501,
+      "Y45-54": 0.2428,
+      "Y55-64": 0.138
+    },
+    "sex_weights_from_pooled_D_GE4": {
+      "M": 0.7848,
+      "F": 0.2152
+    },
+    "age_standardised": {
+      "n_country_years": 271,
+      "n_2024": 18,
+      "median_2024_standardised": 0.4518,
+      "median_2024_crude_same_set": 0.4676,
+      "median_pooled_standardised": 0.4259,
+      "median_pooled_crude_same_set": 0.42,
+      "mean_difference_standardised_minus_crude": -0.0019,
+      "spearman_crude_vs_standardised": 0.9916,
+      "spearman_2024_standardised_vs_rate": -0.4407,
+      "spearman_2024_crude_same_set_vs_rate": -0.451,
+      "n_2024_with_rate": 18,
+      "per_country_ge8y_n": 15,
+      "per_country_ge8y_median": -0.1588,
+      "per_country_ge8y_crude_same_set_median": -0.3214,
+      "label": "direct standardisation to pooled 18-64 age distribution of D_GE4, all five age groups required at coverage >=0.90"
+    },
+    "sex_standardised": {
+      "n_country_years": 287,
+      "n_2024": 19,
+      "median_2024_standardised": 0.4603,
+      "median_2024_crude_same_set": 0.4603,
+      "median_pooled_standardised": 0.416,
+      "median_pooled_crude_same_set": 0.4173,
+      "mean_difference_standardised_minus_crude": -0.0001,
+      "spearman_crude_vs_standardised": 0.9995,
+      "spearman_2024_standardised_vs_rate": -0.4018,
+      "spearman_2024_crude_same_set_vs_rate": -0.4105,
+      "n_2024_with_rate": 19,
+      "per_country_ge8y_n": 15,
+      "per_country_ge8y_median": -0.4324,
+      "per_country_ge8y_crude_same_set_median": -0.4353,
+      "label": "direct standardisation to pooled M/F distribution of D_GE4, both sexes required at coverage >=0.90"
+    },
+    "n_age_standardised": 271,
+    "n_sex_standardised": 287
+  },
+  "benchmarks": {
+    "eu27_2020": {
+      "2010": {
+        "long21_share": 0.4421,
+        "coverage_ratio": 0.7
+      },
+      "2011": {
+        "long21_share": 0.4322,
+        "coverage_ratio": 0.6879
+      },
+      "2012": {
+        "long21_share": 0.4376,
+        "coverage_ratio": 0.6744
+      },
+      "2013": {
+        "long21_share": 0.4355,
+        "coverage_ratio": 0.659
+      },
+      "2014": {
+        "long21_share": 0.4415,
+        "coverage_ratio": 0.6655
+      },
+      "2015": {
+        "long21_share": 0.4477,
+        "coverage_ratio": 0.6545
+      },
+      "2016": {
+        "long21_share": 0.447,
+        "coverage_ratio": 0.6533
+      },
+      "2017": {
+        "long21_share": 0.3929,
+        "coverage_ratio": 0.9377
+      },
+      "2018": {
+        "long21_share": 0.3867,
+        "coverage_ratio": 0.9612
+      },
+      "2019": {
+        "long21_share": 0.392,
+        "coverage_ratio": 0.9679
+      },
+      "2020": {
+        "long21_share": 0.4012,
+        "coverage_ratio": 0.9647
+      },
+      "2021": {
+        "long21_share": 0.4072,
+        "coverage_ratio": 0.9715
+      },
+      "2022": {
+        "long21_share": 0.4011,
+        "coverage_ratio": 0.9726
+      },
+      "2023": {
+        "long21_share": 0.4099,
+        "coverage_ratio": 0.9735
+      },
+      "2024": {
+        "long21_share": 0.4148,
+        "coverage_ratio": 0.9659
+      }
+    },
+    "eu27_2020_2024": {
+      "long21_share": 0.4148,
+      "coverage_ratio": 0.9659
+    },
+    "eu27_years_with_coverage_ge_0.90": [
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024"
+    ],
+    "year_equal_weight": {
+      "n_years": 16,
+      "mean_of_annual_medians": 0.4226,
+      "median_of_annual_medians": 0.4137,
+      "min_max": [
+        0.3975,
+        0.4661
+      ],
+      "annual_medians": {
+        "2008": 0.3975,
+        "2009": 0.4059,
+        "2010": 0.4088,
+        "2011": 0.412,
+        "2012": 0.4144,
+        "2013": 0.4131,
+        "2014": 0.4074,
+        "2015": 0.413,
+        "2016": 0.4153,
+        "2017": 0.4096,
+        "2018": 0.4202,
+        "2019": 0.4271,
+        "2021": 0.4661,
+        "2022": 0.4441,
+        "2023": 0.4463,
+        "2024": 0.4603
+      }
+    },
+    "country_median_2024_vs_eu27": {
+      "country_median_2024": 0.4603,
+      "eu27_2024": 0.4148
+    }
+  },
+  "flag_handling": {
+    "main_297_b_count": 9,
+    "main_297_b_by_year": {
+      "2011": 1,
+      "2013": 1,
+      "2014": 3,
+      "2017": 2,
+      "2019": 1,
+      "2022": 1
+    },
+    "main_ex_b": {
+      "n": 288,
+      "median": 0.4148,
+      "y2024_n": 19,
+      "y2024_median": 0.4603
+    },
+    "pairs_316_b_count": 28,
+    "pairs_ex_b": {
+      "n": 288,
+      "n_2020": 1,
+      "spearman_2024": -0.4105,
+      "n_2024": 19,
+      "per_country_ge8y_n": 16,
+      "per_country_ge8y_median": -0.342
+    },
+    "pairs_ex2020": {
+      "n": 296,
+      "annual_min_max": [
+        -0.4509,
+        -0.0158
+      ],
+      "per_country_ge8y_n": 16,
+      "per_country_ge8y_median": -0.3784,
+      "per_country_ge8y_positive": [
+        "CH",
+        "DK",
+        "EE",
+        "IE",
+        "MT",
+        "PL"
+      ]
+    },
+    "sex_pairs": {
+      "n": 305,
+      "b_count": 26,
+      "n_2020": 18,
+      "median_diff": 0.029,
+      "positive": 242,
+      "ex2020_n": 287,
+      "ex2020_median_diff": 0.029,
+      "ex2020_positive": 230,
+      "ex_b_n": 279,
+      "ex_b_median_diff": 0.0296
+    }
+  },
+  "sex_wording": {
+    "years_male_median_higher": [
+      "2008",
+      "2009",
+      "2010",
+      "2012",
+      "2013",
+      "2014",
+      "2016",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024"
+    ],
+    "years_female_median_higher": [
+      "2011",
+      "2015",
+      "2017",
+      "2018"
+    ],
+    "paired_n": 305,
+    "paired_positive": 242,
+    "paired_positive_share": 0.7934,
+    "paired_positive_by_year": {
+      "2008": 10,
+      "2009": 10,
+      "2010": 11,
+      "2011": 15,
+      "2012": 15,
+      "2013": 15,
+      "2014": 17,
+      "2015": 15,
+      "2016": 15,
+      "2017": 13,
+      "2018": 16,
+      "2019": 16,
+      "2020": 12,
+      "2021": 16,
+      "2022": 15,
+      "2023": 17,
+      "2024": 14
+    },
+    "paired_n_by_year": {
+      "2008": 15,
+      "2009": 16,
+      "2010": 16,
+      "2011": 17,
+      "2012": 17,
+      "2013": 17,
+      "2014": 19,
+      "2015": 19,
+      "2016": 18,
+      "2017": 17,
+      "2018": 20,
+      "2019": 19,
+      "2020": 18,
+      "2021": 19,
+      "2022": 19,
+      "2023": 20,
+      "2024": 19
+    }
+  },
+  "age_wording": {
+    "monotonic_increasing_years": [
+      "2008",
+      "2009",
+      "2010",
+      "2011",
+      "2012",
+      "2013",
+      "2014",
+      "2015",
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024"
+    ],
+    "n_years_checked": 17
+  },
+  "table4_panelC": {
+    "band_medians": {
+      "D4-6": 0.1287,
+      "D7-13": 0.2632,
+      "D14-20": 0.1449,
+      "D21-M1": 0.0979,
+      "M1-3": 0.2101,
+      "M3-6": 0.0712,
+      "D_GE183_PI": 0.0344
+    },
+    "sum_of_band_medians": 0.9504,
+    "mean_country_long21_share_2024": 0.4493,
+    "note": "medians are taken separately for each band and are not additive to 1; the country-level band shares sum to 1 by construction"
+  },
+  "pc_unit_2024": {
+    "n_values": 341,
+    "unique_values": [
+      0.0,
+      100.0
+    ],
+    "n_zero": 22,
+    "zero_cells": [
+      [
+        "NO",
+        "2024",
+        "D14-20"
+      ],
+      [
+        "NO",
+        "2024",
+        "D21-M1"
+      ],
+      [
+        "NO",
+        "2024",
+        "D4-6"
+      ],
+      [
+        "NO",
+        "2024",
+        "D7-13"
+      ],
+      [
+        "NO",
+        "2024",
+        "D_GE183_PI"
+      ],
+      [
+        "PL",
+        "2024",
+        "D_GE183_PI"
+      ],
+      [
+        "LV",
+        "2024",
+        "M1-3"
+      ],
+      [
+        "NO",
+        "2024",
+        "M1-3"
+      ],
+      [
+        "NO",
+        "2024",
+        "M3-6"
+      ],
+      [
+        "BE",
+        "2024",
+        "UNK"
+      ],
+      [
+        "CH",
+        "2024",
+        "UNK"
+      ],
+      [
+        "EE",
+        "2024",
+        "UNK"
+      ],
+      [
+        "ES",
+        "2024",
+        "UNK"
+      ],
+      [
+        "FI",
+        "2024",
+        "UNK"
+      ],
+      [
+        "FR",
+        "2024",
+        "UNK"
+      ],
+      [
+        "HR",
+        "2024",
+        "UNK"
+      ],
+      [
+        "IT",
+        "2024",
+        "UNK"
+      ],
+      [
+        "LU",
+        "2024",
+        "UNK"
+      ],
+      [
+        "MT",
+        "2024",
+        "UNK"
+      ],
+      [
+        "PL",
+        "2024",
+        "UNK"
+      ],
+      [
+        "PT",
+        "2024",
+        "UNK"
+      ],
+      [
+        "RO",
+        "2024",
+        "UNK"
+      ]
+    ],
+    "statement": "PC values are 100 for severity categories with any count and 0 for the one zero cell; because every populated category equals 100 the unit carries no information on the distribution across severity categories and was not used"
+  },
+  "table_s1": {
+    "file": "Table_S1_country_year_full.csv",
+    "rows": 516,
+    "columns": [
+      "geo",
+      "year",
+      "total_n",
+      "d_ge4_n",
+      "fat_n",
+      "nsp_n",
+      "unk_n",
+      "n_D4_6",
+      "n_D7_13",
+      "n_D14_20",
+      "n_D21_M1",
+      "n_M1_3",
+      "n_M3_6",
+      "n_D_GE183_PI",
+      "seg_sum",
+      "coverage_ratio",
+      "long21_share",
+      "flag_b",
+      "flag_u",
+      "rate_rtsinc",
+      "sample_status",
+      "in_main_sample"
+    ],
+    "status_counts": {
+      "main_sample": 297,
+      "excluded_coverage_lt_0.90": 159,
+      "excluded_2020": 20,
+      "excluded_2020_and_coverage_lt_0.90": 9,
+      "excluded_all_bands_zero": 31
+    }
+  }
+}
