@@ -1,0 +1,530 @@
+{
+  "manuscript": "Manuscript_draft_v0.1.md",
+  "generated_by": "make_figures.py",
+  "Figure1": {
+    "kind": "flow_diagram",
+    "data": "absence_duration_panel.csv (valid_share, coverage_ratio, year) and results_stage2.json",
+    "nodes": {
+      "potential_country_years": 527,
+      "any_count_reported": 516,
+      "excluded_all_bands_zero": 31,
+      "valid_country_years": 485,
+      "coverage_ge_0.90": 317,
+      "coverage_lt_0.90": 168,
+      "coverage_ge_0.90_2020": 20,
+      "main_sample": 297,
+      "countries": 26
+    }
+  },
+  "Figure2": {
+    "kind": "annual_distribution",
+    "data": "results_stage2.json (by_year[].cov90) and absence_duration_panel.csv",
+    "years": [
+      2008,
+      2009,
+      2010,
+      2011,
+      2012,
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024
+    ],
+    "median_pct": [
+      39.75,
+      40.59,
+      40.88,
+      41.2,
+      41.44,
+      41.31,
+      40.74,
+      41.3,
+      41.53,
+      40.96,
+      42.02,
+      42.71,
+      46.15,
+      46.61,
+      44.41,
+      44.63,
+      46.03
+    ],
+    "q1_pct": [
+      34.05,
+      30.45,
+      32.56,
+      30.56,
+      29.91,
+      33.18,
+      31.02,
+      32.99,
+      33.26,
+      30.36,
+      30.86,
+      30.04,
+      30.65,
+      32.22,
+      32.16,
+      32.26,
+      32.0
+    ],
+    "q3_pct": [
+      46.84,
+      47.12,
+      43.81,
+      44.22,
+      46.66,
+      46.25,
+      45.6,
+      46.05,
+      45.04,
+      44.99,
+      47.45,
+      46.52,
+      51.95,
+      49.33,
+      49.18,
+      51.64,
+      50.34
+    ],
+    "n_countries": [
+      17,
+      16,
+      18,
+      18,
+      18,
+      18,
+      19,
+      19,
+      18,
+      19,
+      20,
+      19,
+      20,
+      19,
+      20,
+      20,
+      19
+    ],
+    "flag_2020": true,
+    "pooled_median_pct": 41.51,
+    "all_valid_median_pct": [
+      40.45,
+      41.51,
+      42.0,
+      42.5,
+      44.03,
+      44.25,
+      45.18,
+      43.78,
+      44.26,
+      41.59,
+      43.05,
+      43.72,
+      47.06,
+      46.61,
+      45.14,
+      46.81,
+      46.92
+    ]
+  },
+  "Figure3": {
+    "kind": "stacked_composition",
+    "data": "absence_duration_panel.csv 2024 rows with coverage_ratio >= 0.90",
+    "n_countries": 19,
+    "bands": [
+      "share_D4_6",
+      "share_D7_13",
+      "share_D14_20",
+      "share_D21_M1",
+      "share_M1_3",
+      "share_M3_6",
+      "share_D_GE183_PI"
+    ],
+    "band_labels": [
+      "4–6 days",
+      "7–13 days",
+      "14–20 days",
+      "21 days–1 month",
+      "1–3 months",
+      "3–6 months",
+      "≥6 months or permanent incapacity"
+    ],
+    "countries_ordered": [
+      "IE",
+      "DE",
+      "MT",
+      "FI",
+      "AT",
+      "DK",
+      "CH",
+      "LU",
+      "BE",
+      "ES",
+      "PT",
+      "IT",
+      "NL",
+      "FR",
+      "EE",
+      "PL",
+      "HR",
+      "RO",
+      "BG"
+    ],
+    "long21_share": [
+      0.2417,
+      0.2723,
+      0.2846,
+      0.3114,
+      0.32,
+      0.3642,
+      0.4084,
+      0.4089,
+      0.4441,
+      0.4603,
+      0.475,
+      0.4815,
+      0.4981,
+      0.5034,
+      0.5425,
+      0.5572,
+      0.571,
+      0.6305,
+      0.7612
+    ],
+    "band_shares_pct": {
+      "share_D4_6": [
+        0.28,
+        0.31,
+        0.13,
+        0.27,
+        0.2,
+        0.26,
+        0.16,
+        0.2,
+        0.18,
+        0.12,
+        0.1,
+        0.13,
+        0.19,
+        0.12,
+        0.06,
+        0.07,
+        0.11,
+        0.13,
+        0.03
+      ],
+      "share_D7_13": [
+        0.34,
+        0.3,
+        0.41,
+        0.3,
+        0.32,
+        0.24,
+        0.29,
+        0.26,
+        0.27,
+        0.27,
+        0.26,
+        0.24,
+        0.16,
+        0.23,
+        0.21,
+        0.2,
+        0.17,
+        0.11,
+        0.09
+      ],
+      "share_D14_20": [
+        0.14,
+        0.13,
+        0.18,
+        0.12,
+        0.16,
+        0.14,
+        0.15,
+        0.13,
+        0.11,
+        0.15,
+        0.16,
+        0.15,
+        0.15,
+        0.14,
+        0.19,
+        0.17,
+        0.14,
+        0.13,
+        0.12
+      ],
+      "share_D21_M1": [
+        0.07,
+        0.07,
+        0.08,
+        0.09,
+        0.09,
+        0.08,
+        0.1,
+        0.1,
+        0.08,
+        0.12,
+        0.12,
+        0.11,
+        0.08,
+        0.11,
+        0.16,
+        0.16,
+        0.11,
+        0.12,
+        0.08
+      ],
+      "share_M1_3": [
+        0.14,
+        0.14,
+        0.17,
+        0.16,
+        0.18,
+        0.19,
+        0.22,
+        0.22,
+        0.14,
+        0.23,
+        0.23,
+        0.23,
+        0.21,
+        0.21,
+        0.25,
+        0.24,
+        0.21,
+        0.34,
+        0.28
+      ],
+      "share_M3_6": [
+        0.02,
+        0.04,
+        0.03,
+        0.04,
+        0.04,
+        0.06,
+        0.07,
+        0.06,
+        0.03,
+        0.08,
+        0.08,
+        0.04,
+        0.13,
+        0.09,
+        0.12,
+        0.15,
+        0.13,
+        0.11,
+        0.24
+      ],
+      "share_D_GE183_PI": [
+        0.01,
+        0.02,
+        0.0,
+        0.02,
+        0.01,
+        0.03,
+        0.02,
+        0.03,
+        0.2,
+        0.04,
+        0.04,
+        0.1,
+        0.08,
+        0.09,
+        0.02,
+        0.0,
+        0.12,
+        0.06,
+        0.15
+      ]
+    },
+    "pooled_median_line": 41.51
+  },
+  "Figure4": {
+    "kind": "sex_age_scatter",
+    "data": "results_stage2.json (strata_sex.by_year, strata_age.by_year_sel) and absence_duration_panel.csv 2024",
+    "sex": {
+      "years": [
+        2008,
+        2024
+      ],
+      "men_median_pct": [
+        37.22,
+        46.92
+      ],
+      "women_median_pct": [
+        38.56,
+        44.72
+      ]
+    },
+    "age": {
+      "groups": [
+        "Y18-24",
+        "Y25-34",
+        "Y35-44",
+        "Y45-54",
+        "Y55-64"
+      ],
+      "medians_pct": {
+        "2008": [
+          26.84,
+          35.06,
+          39.62,
+          43.16,
+          48.68
+        ],
+        "2015": [
+          29.23,
+          36.66,
+          43.58,
+          47.22,
+          52.77
+        ],
+        "2024": [
+          31.82,
+          38.38,
+          45.53,
+          50.33,
+          55.05
+        ]
+      }
+    },
+    "scatter": {
+      "n": 19,
+      "spearman_rho": -0.4105,
+      "points": [
+        {
+          "country": "AT",
+          "rate_rtsinc": 1456.66,
+          "long21_share_pct": 32.0
+        },
+        {
+          "country": "BE",
+          "rate_rtsinc": 1464.78,
+          "long21_share_pct": 44.41
+        },
+        {
+          "country": "BG",
+          "rate_rtsinc": 92.19,
+          "long21_share_pct": 76.12
+        },
+        {
+          "country": "CH",
+          "rate_rtsinc": 3348.56,
+          "long21_share_pct": 40.84
+        },
+        {
+          "country": "DE",
+          "rate_rtsinc": 1582.32,
+          "long21_share_pct": 27.23
+        },
+        {
+          "country": "DK",
+          "rate_rtsinc": 1765.03,
+          "long21_share_pct": 36.42
+        },
+        {
+          "country": "EE",
+          "rate_rtsinc": 912.94,
+          "long21_share_pct": 54.25
+        },
+        {
+          "country": "ES",
+          "rate_rtsinc": 2641.0,
+          "long21_share_pct": 46.03
+        },
+        {
+          "country": "FI",
+          "rate_rtsinc": 1374.93,
+          "long21_share_pct": 31.14
+        },
+        {
+          "country": "FR",
+          "rate_rtsinc": 2549.77,
+          "long21_share_pct": 50.34
+        },
+        {
+          "country": "HR",
+          "rate_rtsinc": 454.31,
+          "long21_share_pct": 57.1
+        },
+        {
+          "country": "IE",
+          "rate_rtsinc": 911.24,
+          "long21_share_pct": 24.17
+        },
+        {
+          "country": "IT",
+          "rate_rtsinc": 1257.44,
+          "long21_share_pct": 48.15
+        },
+        {
+          "country": "LU",
+          "rate_rtsinc": 1664.36,
+          "long21_share_pct": 40.89
+        },
+        {
+          "country": "MT",
+          "rate_rtsinc": 634.83,
+          "long21_share_pct": 28.46
+        },
+        {
+          "country": "NL",
+          "rate_rtsinc": 1165.93,
+          "long21_share_pct": 49.81
+        },
+        {
+          "country": "PL",
+          "rate_rtsinc": 440.58,
+          "long21_share_pct": 55.72
+        },
+        {
+          "country": "PT",
+          "rate_rtsinc": 2951.26,
+          "long21_share_pct": 47.5
+        },
+        {
+          "country": "RO",
+          "rate_rtsinc": 64.03,
+          "long21_share_pct": 63.05
+        }
+      ]
+    }
+  },
+  "captions_file": "figure_captions.md",
+  "asserts": {
+    "panel_rows": 516,
+    "valid_country_years": 485,
+    "coverage_ge_0.90": 317,
+    "main_sample": 297,
+    "median_2008_pct": 39.75,
+    "median_2024_pct": 46.03,
+    "median_2024_IQR_pct": [
+      32.0,
+      50.34
+    ],
+    "pooled_median_ex2020_pct": 41.51,
+    "y2024_segment_medians_pct": {
+      "D4-6": 12.87,
+      "D7-13": 26.32,
+      "D14-20": 14.49,
+      "D21-M1": 9.79,
+      "M1-3": 21.01,
+      "M3-6": 7.12,
+      "D_GE183_PI": 3.44
+    },
+    "spearman_2024": -0.4105,
+    "figure3_countries": 19
+  }
+}
