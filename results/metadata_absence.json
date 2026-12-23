@@ -1,0 +1,921 @@
+{
+  "generated": "2026-12-23",
+  "source": "Eurostat dissemination API (JSON-stat 2.0), hsw_mi02",
+  "dataset": {
+    "id": "HSW_MI02",
+    "label": "Accidents at work by days lost, sex and age (NACE Rev. 2 activity A, C-N)",
+    "updated": "2026-09-25T11:00:00+0200",
+    "doi": "10.2908/HSW_MI02",
+    "dimensions": [
+      "freq",
+      "unit",
+      "age",
+      "sex",
+      "severity",
+      "nace_r2",
+      "geo",
+      "time"
+    ],
+    "sizes": [
+      1,
+      1,
+      1,
+      1,
+      12,
+      1,
+      35,
+      17
+    ],
+    "severity_labels": {
+      "D4-6": "From 4 to 6 days",
+      "D7-13": "From 7 to 13 days",
+      "D14-20": "From 14 to 20 days",
+      "D21-M1": "From 21 days to 1 month",
+      "M1-3": "From 1 to 3 months",
+      "M3-6": "From 3 to 6 months",
+      "D_GE183_PI": "Permanent incapacity or 183 days or over",
+      "D_GE4": "4 days or over",
+      "FAT": "Fatal",
+      "TOTAL": "Total",
+      "NSP": "Not specified",
+      "UNK": "Unknown"
+    },
+    "nace_label": [
+      "Agriculture; industry and construction (except mining); services of the business economy"
+    ]
+  },
+  "status_flags": {
+    "total_status_cells": 540,
+    "country_cells": 441,
+    "by_flag_total": {
+      "b": 42
+    },
+    "by_year_flag": {
+      "2011|b": 13,
+      "2013|b": 11,
+      "2014|b": 55,
+      "2017|b": 21,
+      "2019|b": 10,
+      "2020|b": 308,
+      "2022|b": 11,
+      "2023|b": 12
+    }
+  },
+  "coverage": {
+    "country_years": 485,
+    "countries": 31,
+    "years": [
+      "2008",
+      "2009",
+      "2010",
+      "2011",
+      "2012",
+      "2013",
+      "2014",
+      "2015",
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024"
+    ],
+    "segment_over_dge4_ratio": {
+      "n": 485,
+      "median": 0.9901,
+      "q1": 0.8606,
+      "q3": 1.0,
+      "min": 0.0217,
+      "max": 1.0004,
+      "frac_ge_0.80": 0.7959,
+      "frac_ge_0.90": 0.6536,
+      "frac_ge_0.95": 0.5649,
+      "frac_gt_1.0": 0.0144
+    }
+  },
+  "by_year_all": {
+    "2008": {
+      "n": 27,
+      "long21_median": 0.4045,
+      "long21_q1": 0.3405,
+      "long21_q3": 0.5003,
+      "long1m_median": 0.2858
+    },
+    "2009": {
+      "n": 27,
+      "long21_median": 0.4151,
+      "long21_q1": 0.3112,
+      "long21_q3": 0.5096,
+      "long1m_median": 0.305
+    },
+    "2010": {
+      "n": 27,
+      "long21_median": 0.42,
+      "long21_q1": 0.3278,
+      "long21_q3": 0.5064,
+      "long1m_median": 0.309
+    },
+    "2011": {
+      "n": 27,
+      "long21_median": 0.425,
+      "long21_q1": 0.3712,
+      "long21_q3": 0.5781,
+      "long1m_median": 0.3147
+    },
+    "2012": {
+      "n": 28,
+      "long21_median": 0.4403,
+      "long21_q1": 0.3382,
+      "long21_q3": 0.576,
+      "long1m_median": 0.3182
+    },
+    "2013": {
+      "n": 28,
+      "long21_median": 0.4425,
+      "long21_q1": 0.3318,
+      "long21_q3": 0.5713,
+      "long1m_median": 0.3272
+    },
+    "2014": {
+      "n": 29,
+      "long21_median": 0.4518,
+      "long21_q1": 0.3376,
+      "long21_q3": 0.5605,
+      "long1m_median": 0.3231
+    },
+    "2015": {
+      "n": 29,
+      "long21_median": 0.4378,
+      "long21_q1": 0.3409,
+      "long21_q3": 0.5594,
+      "long1m_median": 0.328
+    },
+    "2016": {
+      "n": 29,
+      "long21_median": 0.4426,
+      "long21_q1": 0.3431,
+      "long21_q3": 0.5678,
+      "long1m_median": 0.315
+    },
+    "2017": {
+      "n": 30,
+      "long21_median": 0.4159,
+      "long21_q1": 0.3328,
+      "long21_q3": 0.5066,
+      "long1m_median": 0.3156
+    },
+    "2018": {
+      "n": 30,
+      "long21_median": 0.4305,
+      "long21_q1": 0.3349,
+      "long21_q3": 0.5283,
+      "long1m_median": 0.3218
+    },
+    "2019": {
+      "n": 29,
+      "long21_median": 0.4372,
+      "long21_q1": 0.3271,
+      "long21_q3": 0.5215,
+      "long1m_median": 0.3317
+    },
+    "2020": {
+      "n": 29,
+      "long21_median": 0.4706,
+      "long21_q1": 0.3266,
+      "long21_q3": 0.5721,
+      "long1m_median": 0.3399
+    },
+    "2021": {
+      "n": 29,
+      "long21_median": 0.4661,
+      "long21_q1": 0.3222,
+      "long21_q3": 0.5385,
+      "long1m_median": 0.3315
+    },
+    "2022": {
+      "n": 29,
+      "long21_median": 0.4514,
+      "long21_q1": 0.3217,
+      "long21_q3": 0.5409,
+      "long1m_median": 0.3312
+    },
+    "2023": {
+      "n": 29,
+      "long21_median": 0.4681,
+      "long21_q1": 0.3431,
+      "long21_q3": 0.5474,
+      "long1m_median": 0.3378
+    },
+    "2024": {
+      "n": 29,
+      "long21_median": 0.4692,
+      "long21_q1": 0.32,
+      "long21_q3": 0.5572,
+      "long1m_median": 0.3444
+    }
+  },
+  "by_year_cov80": {
+    "2008": {
+      "n": 20,
+      "long21_median": 0.3987,
+      "long21_q1": 0.2971,
+      "long21_q3": 0.4684,
+      "long1m_median": 0.2906
+    },
+    "2009": {
+      "n": 21,
+      "long21_median": 0.407,
+      "long21_q1": 0.3112,
+      "long21_q3": 0.5096,
+      "long1m_median": 0.305
+    },
+    "2010": {
+      "n": 21,
+      "long21_median": 0.4138,
+      "long21_q1": 0.3278,
+      "long21_q3": 0.5064,
+      "long1m_median": 0.314
+    },
+    "2011": {
+      "n": 21,
+      "long21_median": 0.4131,
+      "long21_q1": 0.3332,
+      "long21_q3": 0.496,
+      "long1m_median": 0.3147
+    },
+    "2012": {
+      "n": 22,
+      "long21_median": 0.427,
+      "long21_q1": 0.3382,
+      "long21_q3": 0.4693,
+      "long1m_median": 0.3182
+    },
+    "2013": {
+      "n": 22,
+      "long21_median": 0.4159,
+      "long21_q1": 0.3318,
+      "long21_q3": 0.4638,
+      "long1m_median": 0.3224
+    },
+    "2014": {
+      "n": 23,
+      "long21_median": 0.4497,
+      "long21_q1": 0.3297,
+      "long21_q3": 0.4905,
+      "long1m_median": 0.3221
+    },
+    "2015": {
+      "n": 22,
+      "long21_median": 0.4312,
+      "long21_q1": 0.3346,
+      "long21_q3": 0.4971,
+      "long1m_median": 0.3265
+    },
+    "2016": {
+      "n": 23,
+      "long21_median": 0.4242,
+      "long21_q1": 0.3326,
+      "long21_q3": 0.5678,
+      "long1m_median": 0.3221
+    },
+    "2017": {
+      "n": 23,
+      "long21_median": 0.4141,
+      "long21_q1": 0.3226,
+      "long21_q3": 0.4972,
+      "long1m_median": 0.3161
+    },
+    "2018": {
+      "n": 25,
+      "long21_median": 0.4367,
+      "long21_q1": 0.3349,
+      "long21_q3": 0.5658,
+      "long1m_median": 0.3225
+    },
+    "2019": {
+      "n": 25,
+      "long21_median": 0.4372,
+      "long21_q1": 0.3271,
+      "long21_q3": 0.537,
+      "long1m_median": 0.3317
+    },
+    "2020": {
+      "n": 24,
+      "long21_median": 0.4715,
+      "long21_q1": 0.3266,
+      "long21_q3": 0.5721,
+      "long1m_median": 0.348
+    },
+    "2021": {
+      "n": 24,
+      "long21_median": 0.471,
+      "long21_q1": 0.3222,
+      "long21_q3": 0.5605,
+      "long1m_median": 0.3378
+    },
+    "2022": {
+      "n": 23,
+      "long21_median": 0.4514,
+      "long21_q1": 0.3217,
+      "long21_q3": 0.5106,
+      "long1m_median": 0.3312
+    },
+    "2023": {
+      "n": 24,
+      "long21_median": 0.4738,
+      "long21_q1": 0.3431,
+      "long21_q3": 0.5716,
+      "long1m_median": 0.3477
+    },
+    "2024": {
+      "n": 23,
+      "long21_median": 0.4692,
+      "long21_q1": 0.32,
+      "long21_q3": 0.5425,
+      "long1m_median": 0.3504
+    }
+  },
+  "by_year_cov90": {
+    "2008": {
+      "n": 17,
+      "long21_median": 0.3975,
+      "long21_q1": 0.3405,
+      "long21_q3": 0.4684,
+      "long1m_median": 0.2858
+    },
+    "2009": {
+      "n": 16,
+      "long21_median": 0.4059,
+      "long21_q1": 0.3045,
+      "long21_q3": 0.4712,
+      "long1m_median": 0.3098
+    },
+    "2010": {
+      "n": 18,
+      "long21_median": 0.4088,
+      "long21_q1": 0.3256,
+      "long21_q3": 0.4381,
+      "long1m_median": 0.3115
+    },
+    "2011": {
+      "n": 18,
+      "long21_median": 0.412,
+      "long21_q1": 0.3056,
+      "long21_q3": 0.4422,
+      "long1m_median": 0.3142
+    },
+    "2012": {
+      "n": 18,
+      "long21_median": 0.4144,
+      "long21_q1": 0.2991,
+      "long21_q3": 0.4666,
+      "long1m_median": 0.3182
+    },
+    "2013": {
+      "n": 18,
+      "long21_median": 0.4131,
+      "long21_q1": 0.3318,
+      "long21_q3": 0.4625,
+      "long1m_median": 0.3272
+    },
+    "2014": {
+      "n": 19,
+      "long21_median": 0.4074,
+      "long21_q1": 0.3102,
+      "long21_q3": 0.456,
+      "long1m_median": 0.3176
+    },
+    "2015": {
+      "n": 19,
+      "long21_median": 0.413,
+      "long21_q1": 0.3299,
+      "long21_q3": 0.4605,
+      "long1m_median": 0.3128
+    },
+    "2016": {
+      "n": 18,
+      "long21_median": 0.4153,
+      "long21_q1": 0.3326,
+      "long21_q3": 0.4504,
+      "long1m_median": 0.3048
+    },
+    "2017": {
+      "n": 19,
+      "long21_median": 0.4096,
+      "long21_q1": 0.3036,
+      "long21_q3": 0.4499,
+      "long1m_median": 0.2929
+    },
+    "2018": {
+      "n": 20,
+      "long21_median": 0.4202,
+      "long21_q1": 0.3086,
+      "long21_q3": 0.4745,
+      "long1m_median": 0.3143
+    },
+    "2019": {
+      "n": 19,
+      "long21_median": 0.4271,
+      "long21_q1": 0.3004,
+      "long21_q3": 0.4652,
+      "long1m_median": 0.3112
+    },
+    "2020": {
+      "n": 20,
+      "long21_median": 0.4615,
+      "long21_q1": 0.3065,
+      "long21_q3": 0.5195,
+      "long1m_median": 0.348
+    },
+    "2021": {
+      "n": 19,
+      "long21_median": 0.4661,
+      "long21_q1": 0.3222,
+      "long21_q3": 0.4933,
+      "long1m_median": 0.3315
+    },
+    "2022": {
+      "n": 20,
+      "long21_median": 0.4441,
+      "long21_q1": 0.3216,
+      "long21_q3": 0.4918,
+      "long1m_median": 0.3282
+    },
+    "2023": {
+      "n": 20,
+      "long21_median": 0.4463,
+      "long21_q1": 0.3226,
+      "long21_q3": 0.5164,
+      "long1m_median": 0.3395
+    },
+    "2024": {
+      "n": 19,
+      "long21_median": 0.4603,
+      "long21_q1": 0.32,
+      "long21_q3": 0.5034,
+      "long1m_median": 0.3504
+    }
+  },
+  "by_year_cov95": {
+    "2008": {
+      "n": 16,
+      "long21_median": 0.3987,
+      "long21_q1": 0.3405,
+      "long21_q3": 0.4684,
+      "long1m_median": 0.295
+    },
+    "2009": {
+      "n": 15,
+      "long21_median": 0.407,
+      "long21_q1": 0.3121,
+      "long21_q3": 0.4712,
+      "long1m_median": 0.3146
+    },
+    "2010": {
+      "n": 16,
+      "long21_median": 0.4131,
+      "long21_q1": 0.3256,
+      "long21_q3": 0.4737,
+      "long1m_median": 0.315
+    },
+    "2011": {
+      "n": 16,
+      "long21_median": 0.4191,
+      "long21_q1": 0.3056,
+      "long21_q3": 0.4643,
+      "long1m_median": 0.3168
+    },
+    "2012": {
+      "n": 15,
+      "long21_median": 0.4317,
+      "long21_q1": 0.3815,
+      "long21_q3": 0.4693,
+      "long1m_median": 0.3188
+    },
+    "2013": {
+      "n": 16,
+      "long21_median": 0.4159,
+      "long21_q1": 0.3318,
+      "long21_q3": 0.4638,
+      "long1m_median": 0.3284
+    },
+    "2014": {
+      "n": 15,
+      "long21_median": 0.4086,
+      "long21_q1": 0.3297,
+      "long21_q3": 0.4628,
+      "long1m_median": 0.3209
+    },
+    "2015": {
+      "n": 16,
+      "long21_median": 0.4073,
+      "long21_q1": 0.3108,
+      "long21_q3": 0.4587,
+      "long1m_median": 0.2951
+    },
+    "2016": {
+      "n": 16,
+      "long21_median": 0.4093,
+      "long21_q1": 0.3086,
+      "long21_q3": 0.4504,
+      "long1m_median": 0.3011
+    },
+    "2017": {
+      "n": 14,
+      "long21_median": 0.4131,
+      "long21_q1": 0.3328,
+      "long21_q3": 0.4499,
+      "long1m_median": 0.3168
+    },
+    "2018": {
+      "n": 16,
+      "long21_median": 0.4305,
+      "long21_q1": 0.3349,
+      "long21_q3": 0.4745,
+      "long1m_median": 0.3297
+    },
+    "2019": {
+      "n": 17,
+      "long21_median": 0.4301,
+      "long21_q1": 0.309,
+      "long21_q3": 0.4758,
+      "long1m_median": 0.3317
+    },
+    "2020": {
+      "n": 16,
+      "long21_median": 0.4615,
+      "long21_q1": 0.3045,
+      "long21_q3": 0.5113,
+      "long1m_median": 0.348
+    },
+    "2021": {
+      "n": 18,
+      "long21_median": 0.459,
+      "long21_q1": 0.3222,
+      "long21_q3": 0.4933,
+      "long1m_median": 0.3378
+    },
+    "2022": {
+      "n": 18,
+      "long21_median": 0.4441,
+      "long21_q1": 0.3217,
+      "long21_q3": 0.4918,
+      "long1m_median": 0.3282
+    },
+    "2023": {
+      "n": 18,
+      "long21_median": 0.4629,
+      "long21_q1": 0.3226,
+      "long21_q3": 0.5164,
+      "long1m_median": 0.3477
+    },
+    "2024": {
+      "n": 16,
+      "long21_median": 0.4782,
+      "long21_q1": 0.4084,
+      "long21_q3": 0.5425,
+      "long1m_median": 0.3672
+    }
+  },
+  "y2024_countries": [
+    {
+      "geo": "LV",
+      "long21": 0.0065,
+      "long1m": 0.0043,
+      "coverage": 0.492,
+      "meets_90": false
+    },
+    {
+      "geo": "IS",
+      "long21": 0.2274,
+      "long1m": 0.1468,
+      "coverage": 0.6049,
+      "meets_90": false
+    },
+    {
+      "geo": "IE",
+      "long21": 0.2417,
+      "long1m": 0.168,
+      "coverage": 0.9915,
+      "meets_90": true
+    },
+    {
+      "geo": "DE",
+      "long21": 0.2723,
+      "long1m": 0.2008,
+      "coverage": 0.948,
+      "meets_90": true
+    },
+    {
+      "geo": "MT",
+      "long21": 0.2846,
+      "long1m": 0.2015,
+      "coverage": 1.0,
+      "meets_90": true
+    },
+    {
+      "geo": "HU",
+      "long21": 0.2982,
+      "long1m": 0.2026,
+      "coverage": 0.8105,
+      "meets_90": false
+    },
+    {
+      "geo": "FI",
+      "long21": 0.3114,
+      "long1m": 0.2215,
+      "coverage": 1.0,
+      "meets_90": true
+    },
+    {
+      "geo": "AT",
+      "long21": 0.32,
+      "long1m": 0.2286,
+      "coverage": 0.9429,
+      "meets_90": true
+    },
+    {
+      "geo": "DK",
+      "long21": 0.3642,
+      "long1m": 0.2816,
+      "coverage": 0.9348,
+      "meets_90": true
+    },
+    {
+      "geo": "CH",
+      "long21": 0.4084,
+      "long1m": 0.3104,
+      "coverage": 1.0,
+      "meets_90": true
+    },
+    {
+      "geo": "LU",
+      "long21": 0.4089,
+      "long1m": 0.311,
+      "coverage": 1.0,
+      "meets_90": true
+    },
+    {
+      "geo": "BE",
+      "long21": 0.4441,
+      "long1m": 0.3621,
+      "coverage": 1.0,
+      "meets_90": true
+    },
+    {
+      "geo": "CY",
+      "long21": 0.4442,
+      "long1m": 0.2994,
+      "coverage": 0.7369,
+      "meets_90": false
+    },
+    {
+      "geo": "ES",
+      "long21": 0.4603,
+      "long1m": 0.3406,
+      "coverage": 1.0,
+      "meets_90": true
+    },
+    {
+      "geo": "SI",
+      "long21": 0.4692,
+      "long1m": 0.3236,
+      "coverage": 0.8381,
+      "meets_90": false
+    },
+    {
+      "geo": "PT",
+      "long21": 0.475,
+      "long1m": 0.3504,
+      "coverage": 1.0,
+      "meets_90": true
+    },
+    {
+      "geo": "IT",
+      "long21": 0.4815,
+      "long1m": 0.3723,
+      "coverage": 1.0,
+      "meets_90": true
+    },
+    {
+      "geo": "CZ",
+      "long21": 0.4938,
+      "long1m": 0.3444,
+      "coverage": 0.489,
+      "meets_90": false
+    },
+    {
+      "geo": "NL",
+      "long21": 0.4981,
+      "long1m": 0.4222,
+      "coverage": 0.9911,
+      "meets_90": true
+    },
+    {
+      "geo": "FR",
+      "long21": 0.5034,
+      "long1m": 0.3926,
+      "coverage": 1.0,
+      "meets_90": true
+    },
+    {
+      "geo": "EE",
+      "long21": 0.5425,
+      "long1m": 0.3842,
+      "coverage": 1.0,
+      "meets_90": true
+    },
+    {
+      "geo": "PL",
+      "long21": 0.5572,
+      "long1m": 0.3943,
+      "coverage": 1.0,
+      "meets_90": true
+    },
+    {
+      "geo": "HR",
+      "long21": 0.571,
+      "long1m": 0.4591,
+      "coverage": 1.0,
+      "meets_90": true
+    },
+    {
+      "geo": "SE",
+      "long21": 0.586,
+      "long1m": 0.4726,
+      "coverage": 0.6211,
+      "meets_90": false
+    },
+    {
+      "geo": "LT",
+      "long21": 0.5909,
+      "long1m": 0.4805,
+      "coverage": 0.8192,
+      "meets_90": false
+    },
+    {
+      "geo": "RO",
+      "long21": 0.6305,
+      "long1m": 0.5083,
+      "coverage": 1.0,
+      "meets_90": true
+    },
+    {
+      "geo": "SK",
+      "long21": 0.6557,
+      "long1m": 0.515,
+      "coverage": 0.6531,
+      "meets_90": false
+    },
+    {
+      "geo": "EL",
+      "long21": 0.661,
+      "long1m": 0.5944,
+      "coverage": 0.8845,
+      "meets_90": false
+    },
+    {
+      "geo": "BG",
+      "long21": 0.7612,
+      "long1m": 0.6795,
+      "coverage": 0.9968,
+      "meets_90": true
+    }
+  ],
+  "y2024_cov90_top_bottom": {
+    "bottom3": [
+      [
+        "IE",
+        0.2417
+      ],
+      [
+        "DE",
+        0.2723
+      ],
+      [
+        "MT",
+        0.2846
+      ]
+    ],
+    "top3": [
+      [
+        "HR",
+        0.571
+      ],
+      [
+        "RO",
+        0.6305
+      ],
+      [
+        "BG",
+        0.7612
+      ]
+    ]
+  },
+  "y2024_fail_cov90": [
+    [
+      "LV",
+      0.492
+    ],
+    [
+      "IS",
+      0.6049
+    ],
+    [
+      "HU",
+      0.8105
+    ],
+    [
+      "CY",
+      0.7369
+    ],
+    [
+      "SI",
+      0.8381
+    ],
+    [
+      "CZ",
+      0.489
+    ],
+    [
+      "SE",
+      0.6211
+    ],
+    [
+      "LT",
+      0.8192
+    ],
+    [
+      "SK",
+      0.6531
+    ],
+    [
+      "EL",
+      0.8845
+    ]
+  ],
+  "y2024_cov90_segment_median_shares": {
+    "D4-6": 0.1287,
+    "D7-13": 0.2632,
+    "D14-20": 0.1449,
+    "D21-M1": 0.0979,
+    "M1-3": 0.2101,
+    "M3-6": 0.0712,
+    "D_GE183_PI": 0.0344
+  },
+  "pc_unit_2024": {
+    "n_values": 330,
+    "all_equal_100": false,
+    "min": 0.0,
+    "max": 100.0
+  },
+  "strata_2024": {
+    "age_labels": {
+      "TOTAL": "Total",
+      "Y_LT18": "Less than 18 years",
+      "Y18-24": "From 18 to 24 years",
+      "Y_LT25": "Less than 25 years",
+      "Y25-34": "From 25 to 34 years",
+      "Y25-54": "From 25 to 54 years",
+      "Y35-44": "From 35 to 44 years",
+      "Y45-54": "From 45 to 54 years",
+      "Y55-64": "From 55 to 64 years",
+      "Y_GE55": "55 years or over",
+      "Y_GE65": "65 years or over",
+      "UNK": "Unknown"
+    },
+    "sex_labels": {
+      "T": "Total",
+      "M": "Males",
+      "F": "Females",
+      "UNK": "Unknown"
+    },
+    "sizes": [
+      1,
+      1,
+      12,
+      4,
+      2,
+      1,
+      35,
+      1
+    ],
+    "n_countries_D_GE4_by_age": {
+      "TOTAL": 30,
+      "UNK": 30,
+      "Y18-24": 30,
+      "Y25-34": 30,
+      "Y25-54": 30,
+      "Y35-44": 30,
+      "Y45-54": 30,
+      "Y55-64": 30,
+      "Y_GE55": 30,
+      "Y_GE65": 30,
+      "Y_LT18": 30,
+      "Y_LT25": 30
+    }
+  }
+}
